@@ -124,7 +124,8 @@
 			"rest_length": 0.2,
 			"max_compression": 0.2,
 			"max_extension": 0.15,
-			"max_droop": 0.1
+			"max_droop": 0.1,
+			"center_offset": [0, 0, -0.2398559802]
 		},
 		{
 			"id": "suspension_left_2",
@@ -214,7 +215,8 @@
 			"rest_length": 0.2,
 			"max_compression": 0.2,
 			"max_extension": 0.15,
-			"max_droop": 0.1
+			"max_droop": 0.1,
+			"center_offset": [0, 0, 0.313265819175]
 		},
 		{
 			"id": "suspension_right_1",
@@ -229,7 +231,8 @@
 			"rest_length": 0.2,
 			"max_compression": 0.2,
 			"max_extension": 0.15,
-			"max_droop": 0.1
+			"max_droop": 0.1,
+			"center_offset": [0, 0, -0.2212112927]
 		},
 		{
 			"id": "suspension_right_2",
@@ -319,7 +322,8 @@
 			"rest_length": 0.2,
 			"max_compression": 0.2,
 			"max_extension": 0.15,
-			"max_droop": 0.1
+			"max_droop": 0.1,
+			"center_offset": [0, 0, 0.306910506675]
 		},
 		{
 			"id": "turret_smoke_grenade",

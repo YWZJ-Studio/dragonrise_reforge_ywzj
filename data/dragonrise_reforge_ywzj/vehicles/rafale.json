@@ -18,8 +18,14 @@
 		"x_turn_rate": 2,
 		"y_turn_rate": 3,
 		"z_turn_rate": 8,
-		"vortex_offsets": [[5.1751, 1.746, -5.4411], [-5.1751, 1.746, -5.4411]],
-		"afterburner_offsets": [[0.6112, 1.8884, -6.7048, 0.77], [-0.6112, 1.8884, -6.7048, 0.77]]
+		"vortex_offsets": [
+			[-5.6562, 1.8845, -5.6058],
+			[5.6562, 1.8845, -5.6058]
+		],
+		"afterburner_offsets": [
+			[-0.5793, 2.155, -7.0433, 0.77],
+			[0.5793, 2.155, -7.0433, 0.77]
+		]
 	},
 	"landing_gear_part_id": "landing_gear",
 	"max_health": 500,
@@ -39,7 +45,7 @@
 		"impact_multiplier": 3
 	},
 	"with_warning_receiver": true,
-	"center_offset": [0.0, 1.5106, -0.3468],
+	"center_offset": [0.0, 1.8127, 0.8339],
 	"physics_info": {
 		"mass": 10000,
 		"friction": 20000,
@@ -52,9 +58,11 @@
 			"name": "sighting_system",
 			"type": "ywzj_vehicle:weapon",
 			"structure_bone": "sighting_system",
-			"seat_offset": [0.0, 2.6796, 3.1854],
+			"seat_offset": [0.0, 3.3364, 4.2192],
 			"operator_on_weapon_unit": false,
-			"sub_part_unit_ids": ["radar"],
+			"sub_part_unit_ids": [
+				"radar"
+			],
 			"rot_info": {
 				"x_rot_speed": 0,
 				"y_rot_speed": 0,
@@ -80,7 +88,7 @@
 					"part_unit_id": "pylon_multirole"
 				},
 				{
-					"id": "ywzj_vehicle:magic",
+					"id": "dragonrise_reforge_ywzj:magic",
 					"part_unit_id": "magic"
 				},
 				{
@@ -149,7 +157,9 @@
 				"y_rot_speed": 0
 			},
 			"fire_control_sensor_type": "eo",
-			"weapons": ["dragonrise_reforge_ywzj:aasm"]
+			"weapons": [
+				"dragonrise_reforge_ywzj:aasm"
+			]
 		},
 		{
 			"id": "pylon_multirole_mica",
@@ -166,7 +176,9 @@
 				"y_rot_speed": 0
 			},
 			"fire_control_sensor_type": "rf",
-			"weapons": ["ywzj_vehicle:mica"]
+			"weapons": [
+				"dragonrise_reforge_ywzj:mica"
+			]
 		},
 		{
 			"id": "magic",

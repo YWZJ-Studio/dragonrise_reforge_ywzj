@@ -78,7 +78,8 @@
 			"rest_length": 0.216451701,
 			"max_compression": 0.216451701,
 			"max_extension": 0.162338775,
-			"max_droop": 0.10822585
+			"max_droop": 0.10822585,
+			"center_offset": [0, 0, -0.186813762594]
 		},
 		{
 			"id": "suspension_left_2",
@@ -153,7 +154,8 @@
 			"rest_length": 0.216451701,
 			"max_compression": 0.216451701,
 			"max_extension": 0.162338775,
-			"max_droop": 0.10822585
+			"max_droop": 0.10822585,
+			"center_offset": [0, 0, 0.159427360753]
 		},
 		{
 			"id": "suspension_right_1",
@@ -168,7 +170,8 @@
 			"rest_length": 0.216451701,
 			"max_compression": 0.216451701,
 			"max_extension": 0.162338775,
-			"max_droop": 0.10822585
+			"max_droop": 0.10822585,
+			"center_offset": [0, 0, -0.186813762594]
 		},
 		{
 			"id": "suspension_right_2",
@@ -243,7 +246,8 @@
 			"rest_length": 0.216451701,
 			"max_compression": 0.216451701,
 			"max_extension": 0.162338775,
-			"max_droop": 0.10822585
+			"max_droop": 0.10822585,
+			"center_offset": [0, 0, 0.159427360753]
 		},
 		{
 			"id": "track",

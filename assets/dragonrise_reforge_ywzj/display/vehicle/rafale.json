@@ -7,7 +7,7 @@
 	"animation_controller": "dragonrise_reforge_ywzj:rafale_controller",
 	"special_bone_effects": [
 		{
-			"bone": "bone7",
+			"bone": "window",
 			"type": "transparent"
 		}
 	],
