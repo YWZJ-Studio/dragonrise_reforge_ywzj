@@ -18,6 +18,12 @@
 		"sound_distance": 7
 	},
 	"energy_info": {
+		"gears": [
+			{"gear": -1, "max_speed": 0.15485004},
+			{"gear": 1, "max_speed": 0.16747501},
+			{"gear": 2, "max_speed": 0.50242502},
+			{"gear": 3, "max_speed": 1.00485004}
+		],
 		"energy_capacity": 560,
 		"energy_consumption_per_tick": 0.001527778,
 		"engine_particle_offsets": [[-1.559134, 2.5, 2.1875]]

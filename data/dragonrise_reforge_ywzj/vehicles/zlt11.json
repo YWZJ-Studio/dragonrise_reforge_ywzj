@@ -22,6 +22,12 @@
 		}
 	},
 	"energy_info": {
+		"gears": [
+			{"gear": -1, "max_speed": 0.12595815},
+			{"gear": 1, "max_speed": 0.23157992},
+			{"gear": 2, "max_speed": 0.69473977},
+			{"gear": 3, "max_speed": 1.38947954}
+		],
 		"energy_capacity": 500,
 		"energy_consumption_per_tick": 0.000972222,
 		"engine_particle_offsets": [[-1.596953, 2.0, 1.4375]]
